@@ -44,3 +44,6 @@ next-env.d.ts
 /scriptful-*.html
 /scriptful-*.css
 config.bat
+
+# local VCO test downloads
+vco-dump/

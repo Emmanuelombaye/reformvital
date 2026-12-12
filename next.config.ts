@@ -11,6 +11,14 @@ const nextConfig: NextConfig = {
     deviceSizes: [640, 750, 828, 1080, 1200, 1400],
     imageSizes: [48, 64, 96, 128, 256, 384],
     minimumCacheTTL: 2678400, // 31 days
+    // VCO product photos (Reform Vital's own folder only)
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "qetoshtvhrmbxehxgvje.supabase.co",
+        pathname: "/storage/v1/object/public/tenant-assets/a04fc6e8-0834-4a47-9c38-f89349d0cd23/**",
+      },
+    ],
   },
   async headers() {
     return [
